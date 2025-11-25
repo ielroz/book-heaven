@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Haven Bookstore</title>
+ <link rel="stylesheet" href="Styles.css">
+
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Book Haven Logo" class="logo">
+    <h1>Book Haven Bookstore</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<main>
+  <main class="gallery-page"></main>
+  <h2 class="section-title">Book Haven Collection</h2>
+  <section class="gallery-flex">
+    <div class="product">
+      <img src="imges/The Night Circus book cover.jpg" alt="The Night Circus">
+      <h3>The Night Circus</h3>
+      <p>$12.99</p>
+      <button class="add-to-cart" data-product="The Night Circus" data-price="12.99">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="imges/The Midnight Library book cover.jpg" alt="The Midnight Library">
+      <h3>The Midnight Library</h3>
+      <p>$10.99</p>
+      <button class="add-to-cart" data-product="The Midnight Library" data-price="10.99">Add to Cart</button>
+    </div>
+  </section>
+
+  
+
+  <!-- Cart Modal -->
+  <div id="cartModal">
+    <div class="modal-content">
+      <h3>Your Cart</h3>
+      <ul id="cartItems"></ul>
+      <button id="clearCartBtn">Clear Cart</button>
+      <button id="processOrderBtn">Process Order</button>
+    </div>
+  </div>
+
+  <!-- Custom Order / Feedback Form -->
+  <form id="contactForm" class="custom-order-form">
+    <h3>Custom Order / Feedback</h3>
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="feedback" placeholder="Your Message" required></textarea>
+    <div class="form-buttons">
+      <button type="submit">Submit</button>
+      <button type="button" id="clearFormBtn">Clear Form</button>
+    </div>
+  </form>
+</main>
+
+<footer>
+  <input type="email" id="subscribeEmail" placeholder="Enter your email">
+  <button id="subscribeBtn">Subscribe</button>
+</footer>
+<!-- Example Product -->
+<div class="book">
+  <p>The Great Gatsby</p>
+  <button class="add-to-cart" data-item="The Great Gatsby">Add to Cart</button>
+</div>
+
+<!-- View Cart Modal Trigger -->
+<button id="viewCartBtn">View Cart</button>
+
+<!-- Cart Modal -->
+<div id="cartModal" style="display:none;">
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <button id="clearCartBtn">Clear Cart</button>
+  <button id="processOrderBtn">Process Order</button>
+</div>
+<form id="contactForm">
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+  <textarea id="feedback" placeholder="Your Message"></textarea>
+  <button type="submit">Submit</button>
+  <button type="button" id="clearFormBtn">Clear Form</button>
+</form>
+<footer>
+  <p>&copy; 2025 Book Haven Bookstore | Bringing stories to life.</p>
+  <div class="subscribe">
+    <input type="email" id="subscribeEmail" placeholder="Enter your email">
+    <button id="subscribeBtn">Subscribe</button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
